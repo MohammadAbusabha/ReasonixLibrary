@@ -1,0 +1,6 @@
+@ReasonixLibrary.Api_HostAddress = http://localhost:5145
+
+GET {{ReasonixLibrary.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
